@@ -1,6 +1,6 @@
 This is an ever-expanding list of mods that are indeed compatible with this or work well with it.
 
-## Compatible Mods
+## Compatibility lists
 These mods work fine together.
 This is an ever-expanding list of mods that are indeed compatible with this or work well with it.
 
