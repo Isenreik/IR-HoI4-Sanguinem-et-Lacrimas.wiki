@@ -32,11 +32,12 @@ These mods work together, but there might be tiny conflicts (which you might not
 ## Non-Compatible Mods
 These mods are incompatible and will cause either this mod or the other mod to break or at the very least, be overwritten.
 
-*  Araxiel's Arty Upgrades for SPs
-*  Road to '56
-*  Tech Tree Expansion
-*  Millenium Dawn
-*  Timeline of Iron
-*  Realistic Air Missions v3.3
-*  Black Ice
-*  Expert AI 2.0
+* Araxiel's Arty Upgrades for SPs
+* Road to '56
+* Tech Tree Expansion
+* Millenium Dawn
+* Timeline of Iron
+* Realistic Air Missions v3.3
+* Black Ice
+* Expert AI 2.0
+* DiDays's Common units of WW2
