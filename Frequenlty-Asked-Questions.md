@@ -10,6 +10,7 @@ See the wiki article on that subject: [[Chemical-Warfare]]
 
 ### I'm getting _technology researched_ messages at the start of the game, is that normal?
 Yes. It's a work-around to remain compatible with any and every type of modded or custom nations. It is as intended. I wish I could hide the message for more _immershun_, but this has to do.
+
 The more elaborate explanation: Normally starting technology is set in the `history\countries\TAG - Country.txt`, but that file is also edited for a lot of different things, from politics to starting units, so if I'd be editing the files, SangLac would interfere with any other mod, or worse, other mods might interfere with SangLac. Especially the Heavy Weapons and Anti-Tank weapons are crucial, or else the game will absolutely break.
 
 ### You updated the mod, breaking my saves
