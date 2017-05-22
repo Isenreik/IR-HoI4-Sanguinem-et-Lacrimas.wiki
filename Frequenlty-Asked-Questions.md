@@ -1,5 +1,7 @@
 **Important - Please Read before asking questions:**
 
+
+
 A list of frequently asked questions and their answers.
 
 ### The tech tree is not working
@@ -14,8 +16,8 @@ The more elaborate explanation: Normally starting technology is set in the `hist
 
 ### You updated the mod, breaking my saves
 Yes, that is a thing most likely to happen. If you want to continue playing with an older version, you can always find older versions here:
-[v1.4](https://github.com/Isenreik/HoI4-IR-Sanguinem-et-Lacrimas/tree/V1.4-AI_Overhaul)
-[v1.3](https://github.com/Isenreik/HoI4-IR-Sanguinem-et-Lacrimas/tree/v1.3-legacy)
+* [v1.4](https://github.com/Isenreik/HoI4-IR-Sanguinem-et-Lacrimas/tree/V1.4-AI_Overhaul)
+* [v1.3](https://github.com/Isenreik/HoI4-IR-Sanguinem-et-Lacrimas/tree/v1.3-legacy)
 #### How to install:
 1. On the relevant version page, download the _source code_
 
