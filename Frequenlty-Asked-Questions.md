@@ -1,6 +1,4 @@
-**Important - Please Read before asking questions:**
-
-
+# Important - Please Read before asking questions
 
 A list of frequently asked questions and their answers.
 
